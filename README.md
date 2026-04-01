@@ -7,6 +7,7 @@ passionate about cloud security and threat detection.
 - Microsoft Azure | Microsoft Sentinel
 - SIEM & Log Analysis
 - Kusto Query Language (KQL)
+- C++
 
 ## Projects
 - [Cloud SOC Lab](https://github.com/diegobatres2005-web/cloud-soc-lab) 
