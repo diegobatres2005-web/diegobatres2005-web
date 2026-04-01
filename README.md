@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Diego 👋
 
-<!--
-**diegobatres2005-web/diegobatres2005-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity & CS student at the University of Arkansas, 
+passionate about cloud security and threat detection.
 
-Here are some ideas to get you started:
+## Skills
+- Microsoft Azure | Microsoft Sentinel
+- SIEM & Log Analysis
+- Kusto Query Language (KQL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Cloud SOC Lab](https://github.com/diegobatres2005-web/cloud-soc-lab) 
+  — Honeypot VM + attack detection using Azure & Sentinel
+
+## 📫 Connect
+- [LinkedIn](https://www.linkedin.com/in/diego-batres-72403637a/)
