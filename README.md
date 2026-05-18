@@ -1,7 +1,7 @@
 # Hi, I'm Diego 👋
 
 Cybersecurity & CS student at the University of Arkansas, 
-passionate about cloud security and threat detection.
+passionate about cloud security, threat detectio and AI automation
 
 ## Skills
 - Microsoft Azure | Microsoft Sentinel
