@@ -1,17 +1,19 @@
-# Hi, I'm Diego 👋
+Hi, I'm Diego 👋
+Cybersecurity & CS student at the University of Arkansas, passionate about cloud security, threat detection, Software Engineering and AI automation
 
-Cybersecurity & CS student at the University of Arkansas, 
-passionate about cloud security, threat detectio and AI automation
+Skills
 
-## Skills
-- Microsoft Azure | Microsoft Sentinel
-- SIEM & Log Analysis
-- Kusto Query Language (KQL)
-- C++, Python, Java, JavaScript 
+* Microsoft Azure | Microsoft Sentinel
+* Splunk | SOAR (Catalyst)
+* SIEM & Log Analysis
+* Kusto Query Language (KQL) | Splunk SPL
+* C++, Python, Java, JavaScript
 
-## Projects
-- [Cloud SOC Lab](https://github.com/diegobatres2005-web/cloud-soc-lab) 
-  — Honeypot VM + attack detection using Azure & Sentinel
+Projects
 
-## 📫 Connect
-- [LinkedIn](https://www.linkedin.com/in/diego-batres-72403637a/)
+* [Cloud SOC Lab](https://github.com/diegobatres2005-web/cloud-soc-lab) — Honeypot VM + attack detection using Azure & Sentinel
+* [DDoS Incident Response — CICIDS2017](https://github.com/diegobatres2005-web/cicids2017-ddos-incident-response) — SOC-style investigation of a simulated DDoS attack: Splunk analysis, IRC playbook response, and Catalyst case documentation
+
+📫 Connect
+
+* [LinkedIn](https://www.linkedin.com/in/diego-batres-72403637a/)
